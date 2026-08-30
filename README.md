@@ -1,8 +1,8 @@
 # AgencyFlow AI
 
-> A personal full-stack SaaS prototype for managing digital agencies, projects, clients, tasks, invoices, team collaboration, and AI-assisted workflows.
+> A personal full-stack SaaS prototype for managing digital agencies, projects, clients, tasks, invoices, team collaboration, and intelligent workflows.
 
-**AgencyFlow AI** is a self-initiated portfolio project designed to demonstrate how a multi-module agency management platform can be structured. The project was developed with support from AI-assisted tools, while the architecture, codebase, workflows, and main features were reviewed and understood by the developer.
+**AgencyFlow AI** is a self-initiated portfolio project designed to demonstrate how a multi-module agency management platform can be structured. The architecture, codebase, workflows, and main features were reviewed and understood by the developer.
 
 ## Highlights
 
